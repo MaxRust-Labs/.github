@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img">
+<title>MaxRust Labs</title>
+<defs>
+<radialGradient id="bg" cx="85%" cy="35%" r="80%"><stop stop-color="#202044"/><stop offset="1" stop-color="#0B1020"/></radialGradient>
+<linearGradient id="g"><stop stop-color="#FF905B"/><stop offset=".5" stop-color="#B09BFF"/><stop offset="1" stop-color="#57D9FF"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="98" height="98" rx="0" fill="url(#bg)" stroke="#323957" stroke-width="2"/>
+<g transform="translate(4 4) scale(0.92)">
+<path fill="#FF8351" d="M8 83V19h20v64Z"/>
+<path fill="#FFBB76" d="M8 19h22l20 30v31Z"/>
+<path fill="#AC91FF" d="M50 49l20-30h22L50 80Z"/>
+<path fill="#55DEFF" d="M72 48l20-29v64H72Z"/>
+</g>
+</svg>
