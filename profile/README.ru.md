@@ -4,6 +4,14 @@
 
 Мы создаём открытые инструменты для MAX. Уже сейчас можно встроить Rust SDK в своё приложение или переписываться из терминала. Параллельно мы разрабатываем MaxGram, клиент для Android с прямым подключением к MAX.
 
+## С чего начать
+
+- **Встроить MAX в приложение на Rust:** [Быстрый старт MaxRust](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/README.md#быстрый-старт-за-60-секунд).
+- **Переписываться из терминала:** [Сборка и запуск MaxCLI](https://github.com/MaxRust-Labs/max-cli#maxcli).
+- **Попробовать прототип для Android:** [Сборка MaxGram](https://github.com/MaxRust-Labs/max-android#build-maxgram).
+
+MaxWeb, MaxServer и шесть HTTP SDK пока на этапе планирования. В их репозиториях сейчас только документация.
+
 ## Проекты
 
 <a href="https://github.com/MaxRust-Labs/max-rust"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-ru.svg" alt="max-rust · Rust SDK для Mobile" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-ru.svg" alt="max-web · Независимая библиотека Web MAX" /></a>
