@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="990" height="146" viewBox="0 0 990 146" role="img">
-<title>max-rust · MAX mobile protocol and terminal client</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="485" height="146" viewBox="0 0 485 146" role="img">
+<title>max-rust · MAX mobile protocol in Rust</title>
 <defs>
 <radialGradient id="bg" cx="85%" cy="35%" r="80%"><stop stop-color="#202044"/><stop offset="1" stop-color="#0B1020"/></radialGradient>
 <linearGradient id="g"><stop stop-color="#FF905B"/><stop offset=".5" stop-color="#B09BFF"/><stop offset="1" stop-color="#57D9FF"/></linearGradient>
 </defs>
-<rect x="1" y="1" width="988" height="144" rx="20" fill="url(#bg)" stroke="#323957" stroke-width="2"/>
-<path transform="translate(29 30)" d="M0 10l10 10L0 30M16 30h18" fill="none" stroke="#FF905B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="87" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="31" fill="#F4F6FF" font-weight="600">max-rust</text><text x="30" y="111" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#B5C1D9" font-weight="400">MAX mobile protocol and terminal client</text><text x="882" y="54" font-family="Consolas, monospace" font-size="16" fill="#FF905B" font-weight="600">v0.1.1</text><path d="M938 114l18-18m-16 0h16v16" stroke="#FF905B" stroke-width="2.5" fill="none"/><text x="725" y="111" font-family="Consolas, monospace" font-size="18" fill="#FF905B" font-weight="500">Rust  /  TCP + TLS</text>
+<rect x="1" y="1" width="483" height="144" rx="20" fill="url(#bg)" stroke="#323957" stroke-width="2"/>
+<path transform="translate(29 30)" d="M19 1L36 10V28L19 37L2 28V10ZM2 10L19 19L36 10M19 19V37" fill="none" stroke="#FF905B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="87" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="31" fill="#F4F6FF" font-weight="600">max-rust</text><text x="30" y="111" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#B5C1D9" font-weight="400">MAX mobile protocol in Rust</text><text x="377" y="54" font-family="Consolas, monospace" font-size="16" fill="#FF905B" font-weight="600">v0.1.1</text><path d="M433 114l18-18m-16 0h16v16" stroke="#FF905B" stroke-width="2.5" fill="none"/>
 </svg>

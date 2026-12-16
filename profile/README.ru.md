@@ -6,26 +6,28 @@
 
 ## Проекты
 
-<a href="https://github.com/MaxRust-Labs/max-rust"><img width="100%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-ru.svg" alt="max-rust · v0.1.1" /></a>
+<a href="https://github.com/MaxRust-Labs/max-rust"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-ru.svg" alt="max-rust · Rust SDK для Mobile" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-ru.svg" alt="max-web · Независимая библиотека Web MAX" /></a>
 
-<a href="https://github.com/MaxRust-Labs/max-android"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-android-ru.svg" alt="MaxGram · Android" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-ru.svg" alt="MaxWeb · Rust" /></a>
+<a href="https://github.com/MaxRust-Labs/max-cli"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-cli-ru.svg" alt="max-cli · Терминальный клиент на Ratatui" /></a> <a href="https://github.com/MaxRust-Labs/max-android"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-android-ru.svg" alt="max-android · MaxGram и мост UniFFI" /></a>
 
-<a href="https://github.com/MaxRust-Labs/max-server"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-server-ru.svg" alt="MaxServer · REST API" /></a> <a href="https://github.com/MaxRust-Labs/max-sdks"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-sdks-ru.svg" alt="MaxSDK · TypeScript, Python, Go, PHP, Java, C#" /></a>
+<a href="https://github.com/MaxRust-Labs/max-server"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-server-ru.svg" alt="max-server · Адаптеры Mobile и Web, REST API" /></a> <a href="https://github.com/MaxRust-Labs/max-sdks"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-sdks-ru.svg" alt="max-sdks · Инструменты для шести HTTP-клиентов" /></a>
 
 **Попробовать MaxRust** · [Быстрый старт](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/README.md) · [Примеры](https://github.com/MaxRust-Labs/max-rust/tree/main/crates/max-client/examples) · [Архитектура](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/architecture.md)
 
-К версии 1.0 планируем два пути интеграции. В Rust можно будет выбрать Mobile или Web напрямую. Для других приложений готовим MaxServer с установкой на свой сервер и SDK для TypeScript, Python, Go, PHP, Java и C#.
+MaxRust и MaxWeb развиваются как независимые библиотеки Rust. MaxCLI и MaxGram работают напрямую через Mobile. MaxServer объединит два протокола за единым HTTP API для шести языковых SDK.
+
+**[Дорожные карты семи проектов до 0.2.0](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.ru.md)** · [MaxCLI · код в MaxRust](https://github.com/MaxRust-Labs/max-rust/tree/v0.1.1/crates/max-cli)
 
 <a name="roadmap"></a>
 
 ## Дорожная карта до 1.0.0
 
-**Текущий тег · 0.1.1**   /   **Следующий этап · 0.2**. Проекты развиваются параллельно. Для каждого этапа указано, что нужно проверить перед переходом к следующему.
+**MaxRust · 0.1.1**   /   **Следующий этап · 0.2**. Проекты развиваются параллельно. Для каждого этапа указано, что нужно проверить перед переходом к следующему.
 
 | Версия | Этап | Критерии готовности |
 | --- | --- | --- |
 | `0.1.1` | **Мобильный SDK** | Rust SDK, чат в терминале и мост UniFFI. У прототипа Android версия 0.1.0. |
-| `0.2` | **Архитектура** | Согласовать типы, ошибки и возможности клиентов. Проверить тестовый адаптер, сборку Android в CI и черновик OpenAPI. |
+| `0.2` | **Архитектура** | Вынести CLI и UniFFI из мобильного SDK. Проверить MaxWeb отдельно, собрать MaxGram в CI и сверить тестовый API MaxServer с OpenAPI. |
 | `0.3` | **Подключение** | Проверить вход, восстановление сессии и выход через Mobile и Web. Запустить несколько независимых подключений в Docker. |
 | `0.4` | **Переписка** | Проверить историю, отправку, ответы, правку и удаление в обоих клиентах. Добавить события WebSocket и проверить SDK для TypeScript и Python. |
 | `0.5` | **Медиа и синхронизация** | Передавать файлы и голосовые сообщения. Восстанавливать историю и очередь отправки после перезапуска. Проверить повторную доставку подписанных вебхуков и SDK для Go и PHP. |

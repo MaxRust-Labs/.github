@@ -6,26 +6,28 @@ We build open-source tools for MAX. Today you can use the Rust SDK in your own a
 
 ## Projects
 
-<a href="https://github.com/MaxRust-Labs/max-rust"><img width="100%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-en.svg" alt="max-rust · v0.1.1" /></a>
+<a href="https://github.com/MaxRust-Labs/max-rust"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-en.svg" alt="max-rust · Mobile Rust SDK" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-en.svg" alt="max-web · Independent Web MAX library" /></a>
 
-<a href="https://github.com/MaxRust-Labs/max-android"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-android-en.svg" alt="MaxGram · Android" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-en.svg" alt="MaxWeb · Rust" /></a>
+<a href="https://github.com/MaxRust-Labs/max-cli"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-cli-en.svg" alt="max-cli · Ratatui terminal client" /></a> <a href="https://github.com/MaxRust-Labs/max-android"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-android-en.svg" alt="max-android · MaxGram and UniFFI bridge" /></a>
 
-<a href="https://github.com/MaxRust-Labs/max-server"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-server-en.svg" alt="MaxServer · REST API" /></a> <a href="https://github.com/MaxRust-Labs/max-sdks"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-sdks-en.svg" alt="MaxSDK · TypeScript, Python, Go, PHP, Java, C#" /></a>
+<a href="https://github.com/MaxRust-Labs/max-server"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-server-en.svg" alt="max-server · Mobile and Web adapters, REST API" /></a> <a href="https://github.com/MaxRust-Labs/max-sdks"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-sdks-en.svg" alt="max-sdks · Tooling for six HTTP clients" /></a>
 
 **Try MaxRust** · [Quick start](https://github.com/MaxRust-Labs/max-rust/#60-second-quick-start) · [Examples](https://github.com/MaxRust-Labs/max-rust/tree/main/crates/max-client/examples) · [Architecture](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/architecture.md)
 
-For 1.0 we plan two ways to integrate. Rust apps will choose Mobile or Web directly. Other apps will connect to a self-hosted MaxServer through TypeScript, Python, Go, PHP, Java or C#.
+MaxRust and MaxWeb are independent Rust libraries. MaxCLI and MaxGram use Mobile directly. MaxServer will bring the two protocols together behind one HTTP API for six language SDKs.
+
+**[Explore all seven roadmaps for 0.2.0](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.md)** · [MaxCLI · source in MaxRust](https://github.com/MaxRust-Labs/max-rust/tree/v0.1.1/crates/max-cli)
 
 <a name="roadmap"></a>
 
 ## Road to 1.0.0
 
-**Current tag · 0.1.1** · **Next · 0.2**. The tracks run in parallel. Each milestone describes what we need to verify before moving on.
+**MaxRust · 0.1.1** · **Next · 0.2**. The tracks run in parallel. Each milestone describes what we need to verify before moving on.
 
 | Version | Milestone | Ready when |
 | --- | --- | --- |
 | `0.1.1` | **Mobile SDK** | Rust SDK, terminal chat and UniFFI bridge. The Android prototype is at 0.1.0. |
-| `0.2` | **Architecture** | Define shared types, errors and capabilities. Test a mock backend, reproduce Android builds in CI and draft OpenAPI. |
+| `0.2` | **Architecture** | Separate CLI and UniFFI from the Mobile SDK. Test MaxWeb independently, build MaxGram in CI and validate MaxServer’s mock API against OpenAPI. |
 | `0.3` | **Connections** | Sign in, restore a session and sign out with Mobile and Web. Run multiple isolated instances in Docker. |
 | `0.4` | **Messaging** | Read history, send, reply, edit and delete through both backends. Deliver live events via WebSocket. Test TypeScript and Python clients. |
 | `0.5` | **Media and sync** | Transfer files and voice messages. Recover offline history and queued sends after restart. Test signed webhook retries and Go and PHP clients. |
