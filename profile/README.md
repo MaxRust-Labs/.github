@@ -16,17 +16,17 @@ We build open-source tools for MAX. Today you can use the Rust SDK in your own a
 
 MaxRust and MaxWeb are independent Rust libraries. MaxCLI and MaxGram use Mobile directly. MaxServer will bring the two protocols together behind one HTTP API for six language SDKs.
 
-**[Explore all seven roadmaps for 0.2.0](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.md)** · [MaxCLI · source in MaxRust](https://github.com/MaxRust-Labs/max-rust/tree/v0.1.1/crates/max-cli)
+**[Explore all seven roadmaps for 0.2.0](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.md)** · [MaxCLI](https://github.com/MaxRust-Labs/max-cli) · [MaxRust v0.1.2](https://github.com/MaxRust-Labs/max-rust/releases/tag/v0.1.2)
 
 <a name="roadmap"></a>
 
 ## Road to 1.0.0
 
-**MaxRust · 0.1.1** · **Next · 0.2**. The tracks run in parallel. Each milestone describes what we need to verify before moving on.
+**MaxRust · 0.1.2** · **Next · 0.2**. The tracks run in parallel. Each milestone describes what we need to verify before moving on.
 
 | Version | Milestone | Ready when |
 | --- | --- | --- |
-| `0.1.1` | **Mobile SDK** | Rust SDK, terminal chat and UniFFI bridge. The Android prototype is at 0.1.0. |
+| `0.1.2` | **Mobile SDK** | MaxRust contains five library crates. MaxCLI and MaxGram build in their own repositories. |
 | `0.2` | **Architecture** | Separate CLI and UniFFI from the Mobile SDK. Test MaxWeb independently, build MaxGram in CI and validate MaxServer’s mock API against OpenAPI. |
 | `0.3` | **Connections** | Sign in, restore a session and sign out with Mobile and Web. Run multiple isolated instances in Docker. |
 | `0.4` | **Messaging** | Read history, send, reply, edit and delete through both backends. Deliver live events via WebSocket. Test TypeScript and Python clients. |
