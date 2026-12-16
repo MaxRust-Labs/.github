@@ -4,6 +4,14 @@
 
 We build open-source tools for MAX. Today you can use the Rust SDK in your own app or chat from the terminal. We’re also building MaxGram, an Android client that connects directly to MAX.
 
+## Where to start
+
+- **Build a Rust app:** [MaxRust quick start](https://github.com/MaxRust-Labs/max-rust/#60-second-quick-start).
+- **Chat from a terminal:** [Build and run MaxCLI](https://github.com/MaxRust-Labs/max-cli#maxcli).
+- **Try the Android prototype:** [Build MaxGram](https://github.com/MaxRust-Labs/max-android#build-maxgram).
+
+MaxWeb, MaxServer, and the six HTTP SDKs are at the planning stage. Their repositories currently contain documentation only.
+
 ## Projects
 
 <a href="https://github.com/MaxRust-Labs/max-rust"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-rust-en.svg" alt="max-rust · Mobile Rust SDK" /></a> <a href="https://github.com/MaxRust-Labs/max-web"><img width="49%" src="https://raw.githubusercontent.com/MaxRust-Labs/.github/main/assets/max-web-en.svg" alt="max-web · Independent Web MAX library" /></a>
